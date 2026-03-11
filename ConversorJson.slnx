@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ConversorJson.App/ConversorJson.App.csproj" />
+  <Project Path="ConversorJson.Tests/ConversorJson.Tests.csproj" />
+</Solution>

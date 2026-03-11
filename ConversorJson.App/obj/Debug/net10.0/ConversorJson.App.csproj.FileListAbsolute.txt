@@ -1,0 +1,15 @@
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\bin\Debug\net10.0\ConversorJson.App.exe
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\bin\Debug\net10.0\ConversorJson.App.deps.json
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\bin\Debug\net10.0\ConversorJson.App.runtimeconfig.json
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\bin\Debug\net10.0\ConversorJson.App.dll
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\bin\Debug\net10.0\ConversorJson.App.pdb
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.AssemblyInfoInputs.cache
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.AssemblyInfo.cs
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.csproj.CoreCompileInputs.cache
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.dll
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\refint\ConversorJson.App.dll
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.pdb
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.genruntimeconfig.cache
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ref\ConversorJson.App.dll
+C:\Users\jose.djalma\Documents\Projetos\Pessoais\ConversorJson\ConversorJson.App\obj\Debug\net10.0\ConversorJson.App.sourcelink.json
